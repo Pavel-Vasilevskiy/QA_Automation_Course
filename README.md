@@ -1,0 +1,18 @@
+# QA Automation Course
+
+Automation testing framework built with Python.
+
+## Technologies
+
+- Python
+- Pytest
+- Requests
+- Playwright (planned)
+
+## Project structure
+
+```
+tests/
+requirements.txt
+README.md
+```
