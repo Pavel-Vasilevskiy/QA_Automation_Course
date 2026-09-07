@@ -17,3 +17,6 @@ requirements.txt
 README.md
 ```
 ## My First Git project
+
+## Activation virtual environment command
+.\.venv\Scripts\Activate.ps1 
