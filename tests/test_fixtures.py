@@ -1,6 +1,6 @@
 import pytest
 
-@pytest.fixture
+@pytest.fixture(scope="module")
 def user():
     print("Створюємо користувача")
     return{
@@ -8,7 +8,7 @@ def user():
         "age": 34
     }
 
-@pytest.fixture
+@pytest.fixture(scope="module")
 def db_connection():
     print("\n SETUP: Створюємо з'єднання з базою даних")
     connection = "database connected"
