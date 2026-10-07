@@ -13,7 +13,7 @@ def drone():
     "name, weight, is_attack_drone",
     [
         ("Mark_1", 600, False),
-        ("Mark_2", 800, False),
+        ("Mark_2", 900, False),
         ("Mark_3", 650, False),
     ]
 )
