@@ -24,7 +24,24 @@ def test_drone_max_speed():
     for drone in drone_data:
         assert drone["max_speed"] > 40 
 
+ 
+
+
+@pytest.mark.parametrize(
+    "drone_name, expected_height",
+    [
+        ("Mark_1", 1200),
+        ("Mark_2", 1500),
+        ("Mark_3", 1400),
+    ]
+)
+
 @pytest.mark.smoke
-def test_drone_max_height():
+def test_drone_max_height(drone_name, expected_height):
+    selected_drone = None
     for  drone in drone_data:
-        assert drone["max_height"] >= 1200   
+        if drone["name"] == drone_name:
+            selected_drone = drone
+
+    assert selected_drone is not None
+    assert selected_drone["max_height"] == expected_height  
