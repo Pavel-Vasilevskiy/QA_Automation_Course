@@ -1,5 +1,3 @@
-
-
 drone_data = [
     {"name": "Mark_1",
     "weight": 600,
@@ -25,6 +23,14 @@ drone_data = [
     "max_speed": 80,
     "max_height": 1400,
     "max_distance": 3.5,
+    "is_attack_drone": False,
+    },
+    {"name": "Mark_4",
+    "weight": 750,
+    "is_night_vision": False,
+    "max_speed": 70,
+    "max_height": 1900,
+    "max_distance": 2.5,
     "is_attack_drone": False,
     },
 ]
