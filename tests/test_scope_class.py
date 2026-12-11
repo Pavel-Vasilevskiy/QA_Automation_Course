@@ -30,5 +30,5 @@ class TestCar:
 
     def test_car_color(self, car_test_setup):
         print("\n TEST: Перевіряємо колір авто")
-        assert car_test_setup["color"] != "Blue"
+        assert car_test_setup["color"] != "Blue" # Специально фейлим 1 тест
 
