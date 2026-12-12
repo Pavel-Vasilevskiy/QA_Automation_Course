@@ -11,9 +11,12 @@ if height >= 120:
     elif age <=18:
         print("Teenage ticket is: $7.")
         total_bill += 7
+    elif 45 <= age <= 55:
+        print("Everything is going to be ok. Have a free ride on us! ")
     else:
         print("Adult ticket is $12")
         total_bill += 12
+
     wants_photo = input("Do you want a photo taken? Y or N.").upper()
     if wants_photo == "Y":
         total_bill += 3
