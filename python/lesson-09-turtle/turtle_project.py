@@ -1,7 +1,4 @@
-import time
 import random
-from colorsys import rgb_to_hls, rgb_to_hsv
-from re import fullmatch
 from turtle import Turtle, Screen
 
 timmy_the_turtle = Turtle()
