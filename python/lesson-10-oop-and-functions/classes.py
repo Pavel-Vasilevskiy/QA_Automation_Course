@@ -1,6 +1,3 @@
-from idlelib.colorizer import color_config
-from pydoc import describe
-
 all_users = []
 
 class User:
