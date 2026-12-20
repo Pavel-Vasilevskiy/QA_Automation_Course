@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-# Этот мини проект я делал без задания курса который проходил. Тут я писал код для того что бы тренироваться собирать информацию, записывать её в JSON и открывать файлы JSON.
+# Этот мини-проект я делал без задания курса, который проходил. Тут я писал код для того чтобы тренироваться собирать информацию, записывать её в JSON и открывать файлы JSON.
 
 is_on = True
 json_file = Path(__file__).with_name("test_cases.json")
@@ -17,12 +17,12 @@ def read_from_json():
         print("File is corrupted")
         return []
 
-def add_test():
-    id_tc = int(input("Enter the id of the testCase"))
-    name = input("Enter header for the test case:")
-    test_type = input("What type is it?: API / MANUAL")
-    expected_result = input("Expected Result: ")
 
+def add_test():
+    id_tc = int(input("Enter the id of the testCase: "))
+    name = input("Enter header for the test case: ")
+    test_type = input("What type is it?: API / MANUAL: ")
+    expected_result = input("Expected Result: ")
 
 
     test_case = {
@@ -59,10 +59,6 @@ def show_tests():
 
 while is_on:
     print("Welcome to the Wild Testing program!")
-    # user_name = input("Please enter your name: ")
-    #
-    # if user_name == "QUIT":
-    #     is_on = False
     work_type = input("What are we going to do? ADD/SHOW/QUIT: ").upper()
     if work_type == "ADD":
         add_test()
@@ -71,8 +67,4 @@ while is_on:
     elif work_type == "QUIT":
         is_on = False
     else:
-        print("Incorrect command!\nPrint Again")
-
-
-
-
+        print("Incorrect command!\nPlease try again.")
