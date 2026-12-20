@@ -1,0 +1,26 @@
+[
+    {
+        "ID": 1,
+        "Name": "test  case 01",
+        "Test Type": "api",
+        "Expected Result": "200 ok"
+    },
+    {
+        "ID": 2,
+        "Name": "test test test testcase",
+        "Test Type": "manual",
+        "Expected Result": "Expected Result"
+    },
+    {
+        "ID": 3,
+        "Name": "Login with valid credentials",
+        "Test Type": "Manual",
+        "Expected Result": "After entering any correct credentials - User is logged in. And reaches the Main screen"
+    },
+    {
+        "ID": 4,
+        "Name": "Test Case after refactoring",
+        "Test Type": "Manual",
+        "Expected Result": "This test case should be shown without any issues."
+    }
+]

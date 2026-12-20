@@ -31,7 +31,7 @@ README.md
 | 03 | Оператор `%`, проверка чётности | [odd_or_even.py](python/lesson-03-odd-or-even/odd_or_even.py) |
 | 04 | Условия с диапазонами, `round()` | [bmi_calculator.py](python/lesson-04-bmi-calculator/bmi_calculator.py) |
 | 05 | Множественные условия, подсчёт суммы | [pizza_order.py](python/lesson-05-pizza-order/pizza_order.py) |
-| 06 | Циклы, функции, работа с JSON-файлом | [main.py](python/lesson-06-test-case-runner/main.py) |
+| 06 | Циклы, функции, работа с JSON-файлом | [case_manager.py](python/lesson-06-test-case-manager/case_manager.py) |
 | 07 | Функции, циклы `while` | [pirates.py](python/lesson-07-pirates/pirates.py), [pirates_v2.py](python/lesson-07-pirates/pirates_v2.py) |
 | 08 | Рекурсия | [recursion.py](python/lesson-08-recursion/recursion.py) |
 | 09 | Модули, модуль `turtle`, `random` | [turtle_project.py](python/lesson-09-turtle/turtle_project.py), [turtle_square.py](python/lesson-09-turtle/turtle_square.py), [random_dots.py](python/lesson-09-turtle/random_dots.py) |

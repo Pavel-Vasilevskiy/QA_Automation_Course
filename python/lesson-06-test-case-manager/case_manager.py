@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+# Этот мини-проект я делал без задания курса, который проходил. Тут я писал код для того чтобы тренироваться собирать информацию, записывать её в JSON и открывать файлы JSON.
+
 is_on = True
 json_file = Path(__file__).with_name("test_cases.json")
 
@@ -15,12 +17,12 @@ def read_from_json():
         print("File is corrupted")
         return []
 
-def add_test():
-    id_tc = int(input("Enter the id of the testCase"))
-    name = input("Enter header for the test case:")
-    test_type = input("What type is it?: API / MANUAL")
-    expected_result = input("Expected Result: ")
 
+def add_test():
+    id_tc = int(input("Enter the id of the testCase: "))
+    name = input("Enter header for the test case: ")
+    test_type = input("What type is it?: API / MANUAL: ")
+    expected_result = input("Expected Result: ")
 
 
     test_case = {
@@ -31,7 +33,6 @@ def add_test():
     }
     print("Test Case has been added.")
     print(test_case)
-    print(type(all_tests))
     all_tests.append(test_case)
     write_to_json(all_tests)
 
@@ -49,30 +50,21 @@ def show_tests():
 
     for i, test in enumerate (tests, 1):
         print(f'\n==== TEST #{i}====')
-        print(f"Test Case ID : {test['ID']}")
+        print(f"Test Case ID: {test['ID']}")
         print(f"Name: {test['Name']}")
         print(f"Test Type: {test['Test Type']}")
-        print(f"Expected Result{test['Expected Result']}")
+        print(f"Expected Result: {test['Expected Result']}")
+        print('=====================')
 
-def run_tests():
-    pass
 
 while is_on:
     print("Welcome to the Wild Testing program!")
-    # user_name = input("Please enter your name: ")
-    #
-    # if user_name == "QUIT":
-    #     is_on = False
-    work_type = input("What are we going to do? ADD/RUN/SHOW/QUIT: ").upper()
+    work_type = input("What are we going to do? ADD/SHOW/QUIT: ").upper()
     if work_type == "ADD":
         add_test()
-    if work_type == "RUN":
-        pass
-    if work_type == "SHOW":
+    elif work_type == "SHOW":
         show_tests()
-    if work_type == "QUIT":
+    elif work_type == "QUIT":
         is_on = False
-
-
-
-
+    else:
+        print("Incorrect command!\nPlease try again.")
