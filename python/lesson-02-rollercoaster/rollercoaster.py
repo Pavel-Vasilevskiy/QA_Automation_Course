@@ -20,8 +20,6 @@ if height >= 120:
     wants_photo = input("Do you want a photo taken? Y or N.").upper()
     if wants_photo == "Y":
         total_bill += 3
-    else:
-        pass
 
     print(f"Please pay ${total_bill} and LET'S RIDEEE!")
 
