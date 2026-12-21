@@ -3,9 +3,10 @@ def pirates_and_coins():
     total_coins = int(input("Total coins: "))
 
     captain_piece = total_coins // 2
+    pirates_budget = captain_piece
     pirates_coins = 0
     pirates_count = 0
-    pirates_budget = captain_piece
+
 
     while pirates_coins + next_payment <= pirates_budget:
         pirates_coins += next_payment
@@ -19,6 +20,7 @@ def pirates_and_coins():
         )
 
         next_payment += 1
+
     extra_coins = pirates_budget - pirates_coins
     print(f"Капітан отримує {captain_piece} монет")
     print(f"Кількість піратів + капітан: {pirates_count + 1}")
