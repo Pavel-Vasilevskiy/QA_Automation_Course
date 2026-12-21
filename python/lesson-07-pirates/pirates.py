@@ -1,24 +1,34 @@
-
-
 def pirates_and_coins():
-    a = int(input("The start coin amount: "))
-    m = int(input("Total coins: "))
-    count = int(m // 2)
-    n = 0
+    next_payment = 1
+    total_coins = int(input("Total coins: "))
 
-    while m >= count:
-        m -= a
-        n += 1
-        print(f"Пірат отримує {a} монет.\nЗалишилось монет {m} з {count*2} монет\nКількість Піратів {n}\n\n****************")
-        a += 1
-    n +=1 #+1 за капітана коли кількість монет досягла половини.
-    print(f"Капітан отримує {m} монет")
-    print(f"Кількість піратів + капітан: {n}")
-    return n
+    captain_piece = total_coins // 2
+    pirates_budget = captain_piece
+    pirates_coins = 0
+    pirates_count = 0
 
 
-result = pirates_and_coins()
-# pirates_and_coins(starter,total_coins, counter)
+    while pirates_coins + next_payment <= pirates_budget:
+        pirates_coins += next_payment
+        pirates_count += 1
 
+        print(
+            f"Пірат отримує {next_payment} монет.\n"
+            f"Залишилось для піратів {pirates_budget - pirates_coins} монет\n"
+            f"Кількість піратів: {pirates_count}\n"
+            f"****************"
+        )
+
+        next_payment += 1
+
+    extra_coins = pirates_budget - pirates_coins
+    print(f"Капітан отримує {captain_piece} монет")
+    print(f"Кількість піратів + капітан: {pirates_count + 1}")
+    print(f"Залишок монет {extra_coins}")
+
+    return pirates_count + 1
+
+
+pirates_and_coins()
 
 print("Finish")
