@@ -10,8 +10,8 @@ def main():
 
     for i in range(50):
         for _ in range(4):
-            pavlo_the_turtle.forward(300+i)
-            pavlo_the_turtle.left(90+i)
+            pavlo_the_turtle.forward(300 + i)
+            pavlo_the_turtle.left(90 + i)
 
     screen.exitonclick()
 
