@@ -1,4 +1,3 @@
-
 def fibonacci_r(n):
     if n <=0:
         return 0
@@ -12,10 +11,12 @@ def fibonacci_r(n):
 
 
 
+
+
 def main():
-    for i in range(50):
+    for i in range(10):
         print(fibonacci_r(i))
-    # count_out(4)
+
 
 if __name__ == '__main__':
     main()
