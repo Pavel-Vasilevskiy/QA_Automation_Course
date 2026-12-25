@@ -1,23 +1,24 @@
-all_users = []
+import json
+
 
 class User:
-    def __init__(self, first_name, second_name, car_manufacturer=None, engine = None, model = None, year= None, fuel_type = None):
+    def __init__(self, first_name, last_name, car_manufacturer=None, engine = None, model = None, year= None, fuel_type = None):
         self.car_manufacturer = car_manufacturer
         self.engine = engine
         self.model = model
         self.year = year
         self.fuel_type = fuel_type
         self.first_name = first_name
-        self.second_name = second_name
+        self.last_name = last_name
 
     def get_full_name(self):
-       return f"{self.first_name} {self.second_name}"
+       return f"{self.first_name} {self.last_name}"
 
 
     def describe(self):
         return (f"------Driver-info------\n"
                 f"First Name: {self.first_name}\n"
-                f"Second Name: {self.second_name}\n"
+                f"Second Name: {self.last_name}\n"
                 f"Car manufacturer: {self.car_manufacturer}\n"
                 f"Model {self.model}\n"
                 f"Engine capacity: {self.engine}\n"
@@ -25,69 +26,95 @@ class User:
                 f"Fuel Type: {self.fuel_type}\n"
                 f"-----------------------")
 
+    def to_dict(self):
+        return {
+            "first_name": self.first_name,
+            "last_name": self.last_name,
+            "car_manufacturer": self.car_manufacturer,
+            "model": self.model,
+            "engine": self.engine,
+            "year": self.year,
+            "fuel_type": self.fuel_type
+        }
 
 
+def save_users():
+    file_path = "users.json"
 
-user1 = User("Pavlo", "Vasilevskiy", "Cadillac", "6.4", "Escalade", "2025", "Hybrid")
-user2 = User("Oksana", "Vasilevska", "Nissan", "2.6", "Rouge", "2025", "Gasoline")
-user3 = User("Neonila", "Vasilevska", "Audi", "2", "Q7", "2022", "Electro")
-user4 = User("Neonila2", "Vasilevska", "BMW", "3", "Q7", "2023", "Gasoline")
-user5 = User("Neonila3", "Vasilevska", "Suzuki", "2.5", "Q7", "2005", "Diesel")
-user6 = User("Neonila4", "Vasilevska", "Citroen", "1.6", "Q7", "2021", "Hybrid")
-all_users.append(user1)
-all_users.append(user2)
-all_users.append(user3)
-all_users.append(user4)
-all_users.append(user5)
-all_users.append(user6)
+    with open(file_path, "r") as file:
+        users_data = json.load(file)
 
-# print(user2.get_full_name())
-# print(user2.describe())
+    new_user = add_new_user()
+    users_data.append(new_user)
 
-def search_fuel_type():
-    search_fuel = input("What Fuel do you want to find? ")
-    for user in all_users:
-        if user.fuel_type.lower() == search_fuel.lower():
-            print(user.describe())
+    with open(file_path, "w") as file:
+        json.dump(users_data, file, indent=4)
 
+
+def add_new_user():
+    new_user = (
+        User(input("User\'s first name: "), input("User\'s last name: "), input("Car: "), input("Engine: "), input("Model: "), input("Year: "), input("Fuel type: "))
+    )
+    return new_user.to_dict()
+
+
+# def search_fuel_type():
+#     search_fuel = input("What Fuel do you want to find? ")
+#     users = load_users()
+#
+#     for user in users:
+#         if user["fuel_type"].lower() == search_fuel.lower():
+#             print(User(**user).describe())
+#
+#
+# def search_car_manufacturer():
+#     search_car = input("What Manufacturer do you want to find? ")
+#     users = load_users()
+#
+#     for user in users:
+#         if user["car_manufacturer"].lower() == search_car.lower():
+#             print(User(**user).describe())
+
+#універсальна функція пошуку. яка може знайти будь-якого юзера по ключам і велью
+def search_users(key, value):
+    users = load_users()
+
+    for user in users:
+        if user[key].lower() == value.lower():
+            print(User(**user).describe())
 
 
 
 def show_all_users():
-    for user in all_users:
-        print(user.describe())
+    users = load_users()
 
+    for user in users:
+        print(User(**user).describe())
+
+def load_users():
+    file_path = "users.json"
+
+    with open(file_path, "r") as file:
+        users_data = json.load(file)
+
+    return users_data
 
 while True:
     print("1. Add a new user")
     print("2. Show all the users")
-    print("3. Search the fuel Type")
-    print("4. Exit")
+    print("3. Search users by the fuel Type")
+    print("4. Search users by the car manufacturer")
+    print("5. Exit")
 
-    choice = input("What do you want to do?")
+    choice = input("What do you want to do?: ")
 
     if choice == "1":
-        pass
+        save_users()
     elif choice == "2":
         show_all_users()
     elif choice == "3":
-        search_fuel_type()
+        search_users("fuel_type",input("What Fuel do you want to find? "))
     elif choice == "4":
+        search_users("car_manufacturer", input("What Manufacturer do you want to find? "))
+    elif choice == "5":
         break
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
