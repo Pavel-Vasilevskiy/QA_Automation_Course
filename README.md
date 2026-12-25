@@ -16,7 +16,8 @@ AI (Claude) используется для объяснений, поиска �
 
 - структура репозитория, README и удаление неиспользуемых импортов (PR #1, #2);
 - финальные правки урока 09 после ревью (PR #10);
-- урок 10: код существенно переработан с помощью AI (PR #11).
+- урок 10: версия, переписанная AI (PR #11), отменена через `git revert`, код
+  доработан самостоятельно (PR #12). AI сгенерировал часть тестовых данных в `users.json`.
 
 ## Структура репозитория
 
@@ -45,7 +46,7 @@ README.md
 | 07 | Функции, циклы `while` | [pirates.py](python/lesson-07-pirates/pirates.py) |
 | 08 | Рекурсия | [recursion.py](python/lesson-08-recursion/recursion.py) |
 | 09 | Модули, модуль `turtle`, `random` | [turtle_project.py](python/lesson-09-turtle/turtle_project.py), [turtle_spiral.py](python/lesson-09-turtle/turtle_spiral.py), [random_dots.py](python/lesson-09-turtle/random_dots.py) |
-| 10 | ООП, классы, декораторы, lambda | [oop.py](python/lesson-10-oop-and-functions/oop.py), [classes.py](python/lesson-10-oop-and-functions/classes.py), [decorators.py](python/lesson-10-oop-and-functions/decorators.py), [lambda_functions.py](python/lesson-10-oop-and-functions/lambda_functions.py) |
+| 10 | ООП, классы, хранение данных в JSON, декораторы, lambda | [oop.py](python/lesson-10-oop-and-functions/oop.py), [classes.py](python/lesson-10-oop-and-functions/classes.py), [decorators.py](python/lesson-10-oop-and-functions/decorators.py), [lambda_functions.py](python/lesson-10-oop-and-functions/lambda_functions.py) |
 
 ## Практика с pytest
 
