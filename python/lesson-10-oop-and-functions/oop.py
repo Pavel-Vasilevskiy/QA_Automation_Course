@@ -12,12 +12,14 @@ class Person:
         print(f"Person says: {message}")
 
     def display(self):
-        print(f"Name: {self.name}, Age: {self.age}, Company: {self.company}")
+        print(f"Name: {self.name}, Age: {self.age}")
 
 
 
-p1 = Person()
-p2 = Person()
-p3 = Person()
+p1 = Person("Pavlo", "34")
+p2 = Person("Oksana", "27")
+p3 = Person("Nelya","4")
 
 p1.say_hello()
+p2.display()
+p3.say(f"My Name is {p3.name}, and I am {p3.age} years oldd. My parents are {p1.name}, and {p2.name}")
