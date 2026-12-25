@@ -1,0 +1,281 @@
+[
+    {
+        "first_name": "Pavlo",
+        "last_name": "Vasylevskyi",
+        "car_manufacturer": "Citroen",
+        "model": "C4",
+        "engine": "1.6",
+        "year": "2007",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Max",
+        "last_name": "Yakymchuk",
+        "car_manufacturer": "Ford",
+        "model": "Focus",
+        "engine": "2",
+        "year": "2012",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Sandy",
+        "last_name": "Smith",
+        "car_manufacturer": "Opel",
+        "model": "Astra",
+        "engine": "1.4",
+        "year": "2010",
+        "fuel_type": "Diesel"
+    },
+    {
+        "first_name": "Pavlo",
+        "last_name": "Vasilevskiy",
+        "car_manufacturer": "Cadillac",
+        "model": "Escalade",
+        "engine": "6.4",
+        "year": "2025",
+        "fuel_type": "Hybrid"
+    },
+    {
+        "first_name": "Oksana",
+        "last_name": "Vasilevska",
+        "car_manufacturer": "Nissan",
+        "model": "Rouge",
+        "engine": "2.6",
+        "year": "2025",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Neonila",
+        "last_name": "Vasilevska",
+        "car_manufacturer": "Audi",
+        "model": "Q7",
+        "engine": "2",
+        "year": "2022",
+        "fuel_type": "Electro"
+    },
+    {
+        "first_name": "Neonila2",
+        "last_name": "Vasilevska",
+        "car_manufacturer": "BMW",
+        "model": "Q7",
+        "engine": "3",
+        "year": "2023",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Neonila3",
+        "last_name": "Vasilevska",
+        "car_manufacturer": "Suzuki",
+        "model": "Q7",
+        "engine": "2.5",
+        "year": "2005",
+        "fuel_type": "Diesel"
+    },
+    {
+        "first_name": "Neonila4",
+        "last_name": "Vasilevska",
+        "car_manufacturer": "Citroen",
+        "model": "Q7",
+        "engine": "1.6",
+        "year": "2021",
+        "fuel_type": "Hybrid"
+    },
+    {
+        "first_name": "Alexander",
+        "last_name": "Petrov",
+        "car_manufacturer": "Toyota",
+        "model": "Camry",
+        "engine": "2.5",
+        "year": "2020",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Maria",
+        "last_name": "Ivanova",
+        "car_manufacturer": "Tesla",
+        "model": "Model 3",
+        "engine": "Electric",
+        "year": "2023",
+        "fuel_type": "Electro"
+    },
+    {
+        "first_name": "Daniel",
+        "last_name": "Smith",
+        "car_manufacturer": "Mercedes-Benz",
+        "model": "E-Class",
+        "engine": "3.0",
+        "year": "2022",
+        "fuel_type": "Diesel"
+    },
+    {
+        "first_name": "Sofia",
+        "last_name": "Miller",
+        "car_manufacturer": "Volkswagen",
+        "model": "Tiguan",
+        "engine": "2.0",
+        "year": "2019",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Maxim",
+        "last_name": "Kovalenko",
+        "car_manufacturer": "Hyundai",
+        "model": "Tucson",
+        "engine": "1.6",
+        "year": "2021",
+        "fuel_type": "Hybrid"
+    },
+    {
+        "first_name": "Emily",
+        "last_name": "Johnson",
+        "car_manufacturer": "Ford",
+        "model": "Mustang",
+        "engine": "5.0",
+        "year": "2018",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Andrii",
+        "last_name": "Melnyk",
+        "car_manufacturer": "Skoda",
+        "model": "Octavia",
+        "engine": "2.0",
+        "year": "2020",
+        "fuel_type": "Diesel"
+    },
+    {
+        "first_name": "Olivia",
+        "last_name": "Brown",
+        "car_manufacturer": "BMW",
+        "model": "i4",
+        "engine": "Electric",
+        "year": "2024",
+        "fuel_type": "Electro"
+    },
+    {
+        "first_name": "Lucas",
+        "last_name": "Wilson",
+        "car_manufacturer": "Honda",
+        "model": "CR-V",
+        "engine": "2.0",
+        "year": "2017",
+        "fuel_type": "Hybrid"
+    },
+    {
+        "first_name": "Anastasia",
+        "last_name": "Shevchenko",
+        "car_manufacturer": "Mazda",
+        "model": "CX-5",
+        "engine": "2.5",
+        "year": "2022",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Ethan",
+        "last_name": "Davis",
+        "car_manufacturer": "Volvo",
+        "model": "XC60",
+        "engine": "2.0",
+        "year": "2021",
+        "fuel_type": "Diesel"
+    },
+    {
+        "first_name": "Anna",
+        "last_name": "Schmidt",
+        "car_manufacturer": "Audi",
+        "model": "A6",
+        "engine": "3.0",
+        "year": "2019",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Michael",
+        "last_name": "Garcia",
+        "car_manufacturer": "Renault",
+        "model": "Zoe",
+        "engine": "Electric",
+        "year": "2022",
+        "fuel_type": "Electro"
+    },
+    {
+        "first_name": "Viktoria",
+        "last_name": "Bondarenko",
+        "car_manufacturer": "Kia",
+        "model": "Sportage",
+        "engine": "1.6",
+        "year": "2023",
+        "fuel_type": "Hybrid"
+    },
+    {
+        "first_name": "James",
+        "last_name": "Taylor",
+        "car_manufacturer": "Chevrolet",
+        "model": "Camaro",
+        "engine": "6.2",
+        "year": "2016",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Dmytro",
+        "last_name": "Tkachenko",
+        "car_manufacturer": "Peugeot",
+        "model": "3008",
+        "engine": "1.5",
+        "year": "2020",
+        "fuel_type": "Diesel"
+    },
+    {
+        "first_name": "Isabella",
+        "last_name": "Martinez",
+        "car_manufacturer": "Lexus",
+        "model": "RX 450h",
+        "engine": "3.5",
+        "year": "2021",
+        "fuel_type": "Hybrid"
+    },
+    {
+        "first_name": "Oliver",
+        "last_name": "Anderson",
+        "car_manufacturer": "Porsche",
+        "model": "Taycan",
+        "engine": "Electric",
+        "year": "2024",
+        "fuel_type": "Electro"
+    },
+    {
+        "first_name": "Yulia",
+        "last_name": "Kravchenko",
+        "car_manufacturer": "Subaru",
+        "model": "Forester",
+        "engine": "2.5",
+        "year": "2018",
+        "fuel_type": "Gasoline"
+    },
+    {
+        "first_name": "Noah",
+        "last_name": "Thomas",
+        "car_manufacturer": "Land Rover",
+        "model": "Discovery",
+        "engine": "3.0",
+        "year": "2022",
+        "fuel_type": "Diesel"
+    },
+    {
+        "first_name": "\u0412\u0430\u0434\u0438\u043c",
+        "last_name": "\u041b\u0435\u0432\u0438\u043d\u0441\u043a\u0438\u0439",
+        "car_manufacturer": "Renault",
+        "model": "Duster",
+        "engine": "1.8",
+        "year": "2020",
+        "fuel_type": "Diesel"
+    },
+    {
+        "first_name": "Farhid",
+        "last_name": "Hambe",
+        "car_manufacturer": "Volvo",
+        "model": "XC70",
+        "engine": "2.2",
+        "year": "2010",
+        "fuel_type": "Gasoline"
+    }
+]
