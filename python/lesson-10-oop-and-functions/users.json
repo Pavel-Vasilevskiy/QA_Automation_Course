@@ -268,5 +268,14 @@
         "engine": "1.8",
         "year": "2020",
         "fuel_type": "Diesel"
+    },
+    {
+        "first_name": "Farhid",
+        "last_name": "Hambe",
+        "car_manufacturer": "Volvo",
+        "model": "XC70",
+        "engine": "2.2",
+        "year": "2010",
+        "fuel_type": "Gasoline"
     }
 ]

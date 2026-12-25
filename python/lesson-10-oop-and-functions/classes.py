@@ -1,5 +1,8 @@
 import json
+from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent
+file_path = BASE_DIR / "users.json"
 
 class User:
     def __init__(self, first_name, last_name, car_manufacturer=None, engine = None, model = None, year= None, fuel_type = None):
@@ -39,7 +42,6 @@ class User:
 
 
 def save_users():
-    file_path = "users.json"
 
     with open(file_path, "r") as file:
         users_data = json.load(file)
@@ -56,7 +58,6 @@ def add_new_user():
         User(input("User\'s first name: "), input("User\'s last name: "), input("Car: "), input("Engine: "), input("Model: "), input("Year: "), input("Fuel type: "))
     )
     return new_user.to_dict()
-
 
 # def search_fuel_type():
 #     search_fuel = input("What Fuel do you want to find? ")
@@ -75,13 +76,19 @@ def add_new_user():
 #         if user["car_manufacturer"].lower() == search_car.lower():
 #             print(User(**user).describe())
 
+
 #універсальна функція пошуку. яка може знайти будь-якого юзера по ключам і велью
 def search_users(key, value):
     users = load_users()
-
+    item_counter = 0
     for user in users:
         if user[key].lower() == value.lower():
             print(User(**user).describe())
+            item_counter += 1
+    if item_counter == 0:
+        print("=======================")
+        print(f"Item {value.lower()} is not in the database")
+        print("=======================")
 
 
 
@@ -92,7 +99,6 @@ def show_all_users():
         print(User(**user).describe())
 
 def load_users():
-    file_path = "users.json"
 
     with open(file_path, "r") as file:
         users_data = json.load(file)
