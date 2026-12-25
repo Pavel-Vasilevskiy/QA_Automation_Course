@@ -1,30 +1,23 @@
 class Person:
-    def __init__(self, name, age, company=None):
+
+    def __init__(self, name, age):
         self.name = name
         self.age = age
-        self.company = company
-
-    def __str__(self):
-        return f"Name: {self.name}, Age: {self.age}, Company: {self.company or '-'}"
+        print(f"Object of class Person was created: {name} age - {age} ")
 
     def say_hello(self):
-        print(f"Hello, my name is {self.name}")
+        print("Hello World")
 
     def say(self, message):
-        print(f"{self.name} says: {message}")
+        print(f"Person says: {message}")
+
+    def display(self):
+        print(f"Name: {self.name}, Age: {self.age}, Company: {self.company}")
 
 
-def main():
-    p1 = Person("Alice", 30, "Acme")
-    p2 = Person("Bob", 25)
-    p3 = Person("Charlie", 41, "Globex")
 
-    for person in (p1, p2, p3):
-        print(person)
+p1 = Person()
+p2 = Person()
+p3 = Person()
 
-    p1.say_hello()
-    p2.say("Nice to meet you!")
-
-
-if __name__ == "__main__":
-    main()
+p1.say_hello()
